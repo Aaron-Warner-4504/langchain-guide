@@ -1,0 +1,566 @@
+2025-09-08 20:06:35,653 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 20:06:35,656 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 20:06:35,656 - __main__ - WARNING - Notion token not provided
+2025-09-08 20:06:35,656 - __main__ - WARNING - Slack bot token not provided
+2025-09-08 20:06:35,656 - __main__ - WARNING - Spotify credentials not provided
+2025-09-08 20:11:21,947 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 20:11:21,953 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 20:11:22,169 - __main__ - INFO - Notion client initialized
+2025-09-08 20:11:22,169 - __main__ - WARNING - Slack bot token not provided
+2025-09-08 20:11:22,169 - __main__ - WARNING - Spotify credentials not provided
+2025-09-08 20:29:22,192 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 20:29:22,197 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 20:29:22,424 - __main__ - INFO - Notion client initialized
+2025-09-08 20:29:22,426 - __main__ - INFO - Slack client initialized
+2025-09-08 20:29:22,426 - __main__ - WARNING - Spotify credentials not provided
+2025-09-08 20:53:28,233 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 20:53:28,238 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 20:53:28,509 - __main__ - INFO - Notion client initialized
+2025-09-08 20:53:28,509 - __main__ - INFO - Slack client initialized
+2025-09-08 20:53:28,510 - __main__ - INFO - Spotify client initialized
+2025-09-08 21:00:13,766 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 21:00:13,774 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 21:00:14,135 - __main__ - INFO - Notion client initialized
+2025-09-08 21:00:14,135 - __main__ - INFO - Slack client initialized
+2025-09-08 21:00:14,139 - __main__ - INFO - Spotify client initialized
+2025-09-08 21:01:02,747 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 21:01:02,753 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 21:01:03,028 - __main__ - INFO - Notion client initialized
+2025-09-08 21:01:03,028 - __main__ - INFO - Slack client initialized
+2025-09-08 21:01:03,028 - __main__ - INFO - Spotify client initialized
+2025-09-08 21:01:59,925 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 21:01:59,938 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 21:02:00,232 - __main__ - INFO - Notion client initialized
+2025-09-08 21:02:00,232 - __main__ - INFO - Slack client initialized
+2025-09-08 21:02:00,232 - __main__ - INFO - Spotify client initialized
+2025-09-08 21:03:34,510 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 21:03:34,516 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 21:03:34,896 - __main__ - INFO - Notion client initialized
+2025-09-08 21:03:34,896 - __main__ - INFO - Slack client initialized
+2025-09-08 21:03:34,904 - __main__ - INFO - Spotify client initialized
+2025-09-08 21:03:34,938 - __main__ - INFO - Starting AI Mental Health Assistant (chat mode)...
+2025-09-08 21:04:01,286 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:05:37,723 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 21:05:37,726 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 21:05:37,986 - __main__ - INFO - Notion client initialized
+2025-09-08 21:05:37,986 - __main__ - INFO - Slack client initialized
+2025-09-08 21:05:37,986 - __main__ - INFO - Spotify client initialized
+2025-09-08 21:05:38,025 - __main__ - INFO - Starting AI Mental Health Assistant (chat mode)...
+2025-09-08 21:05:50,036 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:07:47,526 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:15:54,531 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 21:15:54,538 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 21:15:54,566 - __main__ - INFO - Notion client initialized
+2025-09-08 21:15:54,566 - __main__ - INFO - Slack client initialized
+2025-09-08 21:15:54,566 - __main__ - INFO - Spotify client initialized
+2025-09-08 21:16:34,063 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 21:16:34,066 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 21:16:34,096 - __main__ - INFO - Notion client initialized
+2025-09-08 21:16:34,106 - __main__ - INFO - Slack client initialized
+2025-09-08 21:16:34,109 - __main__ - INFO - Spotify client initialized
+2025-09-08 21:17:04,639 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:17:08,017 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:08,023 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 21:17:08,540 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:08,542 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 21:17:12,203 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:12,204 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 21:17:12,729 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:12,732 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 21:17:14,237 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:14,241 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 21:17:14,816 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:14,817 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 21:17:14,819 - __main__ - ERROR - Error getting calendar events: unsupported type for timedelta hours component: str
+2025-09-08 21:17:15,147 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-09-08 21:17:15,147 - __main__ - ERROR - Error in ai_stress_predictor_and_advisor: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-09-08 21:17:15,506 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:17:17,852 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:17,854 - __main__ - INFO - Found 0 Notion pages matching 'analyze my stress patterns'
+2025-09-08 21:17:19,152 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:19,156 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 21:17:19,743 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:19,743 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 21:17:21,027 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:21,029 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 21:17:21,531 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:21,536 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 21:17:22,134 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:22,136 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 21:17:22,617 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:22,617 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 21:17:22,975 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2025-09-08 21:17:22,976 - __main__ - ERROR - Error in ai_notion_wellness_coach: Error code: 400 - {'error': {'message': 'The model `mixtral-8x7b-32768` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2025-09-08 21:17:23,270 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:17:25,006 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:25,006 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 21:17:26,304 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:26,304 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 21:17:26,906 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:26,909 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 21:17:29,523 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:29,525 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 21:17:30,289 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:30,291 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 21:17:30,755 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:30,757 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 21:17:33,486 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:17:33,841 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:17:37,513 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:37,513 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 21:17:38,147 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:38,147 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 21:17:39,291 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:39,291 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 21:17:40,560 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:40,562 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 21:17:41,180 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:41,182 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 21:17:42,812 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:17:42,814 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 21:17:44,277 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:17:44,665 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:18:58,234 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 21:18:58,236 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 21:18:58,275 - __main__ - INFO - Notion client initialized
+2025-09-08 21:18:58,277 - __main__ - INFO - Slack client initialized
+2025-09-08 21:18:58,277 - __main__ - INFO - Spotify client initialized
+2025-09-08 21:19:28,770 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:19:33,376 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:19:33,378 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 21:19:34,138 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:19:34,138 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 21:19:34,709 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:19:34,709 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 21:19:35,323 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:19:35,324 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 21:19:36,550 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:19:36,553 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 21:19:37,105 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:19:37,107 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 21:19:39,211 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:19:39,731 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:29:45,333 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:29:48,675 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:29:48,679 - __main__ - INFO - Found 2 Notion pages matching 'analyze my stress patterns and provide strategies to manage anger'
+2025-09-08 21:29:49,144 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:29:49,145 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 21:29:49,567 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:29:49,568 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 21:29:50,674 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:29:50,675 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 21:29:51,143 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:29:51,144 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 21:29:52,228 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:29:52,230 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 21:29:53,010 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:29:53,011 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 21:29:55,017 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:29:55,284 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:29:57,607 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:29:57,608 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 21:29:58,808 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:29:58,809 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 21:29:59,405 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:29:59,407 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 21:30:00,195 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:30:00,197 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 21:30:00,783 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:30:00,784 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 21:30:01,974 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:30:01,976 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 21:30:05,146 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:30:05,801 - __main__ - INFO - Wellness break scheduled: https://www.google.com/calendar/event?eid=NDdjMm5vcmhyZThldXU3czVnczI4bHVlYmsgcHJhbmF2a29kbGluZ2VAbQ
+2025-09-08 21:30:06,109 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:30:09,791 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:30:09,792 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 21:30:12,203 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:30:12,204 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 21:30:13,378 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:30:13,380 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 21:30:14,974 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:30:14,977 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 21:30:15,413 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:30:15,414 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 21:30:16,239 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 21:30:16,242 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 21:30:17,591 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 21:30:17,992 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 22:11:13,495 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 22:11:13,501 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 22:11:13,536 - __main__ - INFO - Notion client initialized
+2025-09-08 22:11:13,538 - __main__ - INFO - Slack client initialized
+2025-09-08 22:11:13,539 - __main__ - INFO - Spotify client initialized
+2025-09-08 22:13:33,358 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 22:13:35,799 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 22:13:35,803 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 22:13:36,329 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 22:13:36,329 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 22:13:37,519 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 22:13:37,519 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 22:13:38,119 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 22:13:38,121 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 22:13:40,372 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 22:13:40,377 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 22:13:41,009 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 22:13:41,012 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 22:13:44,087 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 22:13:44,436 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 22:13:47,596 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 22:13:47,597 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 22:13:48,428 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 22:13:48,429 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 22:13:49,317 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 22:13:49,319 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 22:13:53,471 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 22:13:53,532 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 22:13:57,126 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 22:13:57,131 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 22:13:58,116 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 22:13:58,120 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 22:14:01,196 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 22:14:01,897 - __main__ - INFO - Wellness break scheduled: https://www.google.com/calendar/event?eid=cTRlcXF2MzhodHM1OHR1ZnZyNTNyOWlxNTQgcHJhbmF2a29kbGluZ2VAbQ
+2025-09-08 22:14:02,275 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:31:13,298 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 23:31:13,308 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 23:31:13,326 - __main__ - INFO - Notion client initialized
+2025-09-08 23:31:13,326 - __main__ - INFO - Slack client initialized
+2025-09-08 23:31:13,326 - __main__ - INFO - Spotify client initialized
+2025-09-08 23:37:46,218 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:37:49,901 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:37:49,908 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 23:37:50,408 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:37:50,409 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 23:37:51,221 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:37:51,222 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 23:37:54,609 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:37:54,610 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 23:37:55,221 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:37:55,222 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 23:37:55,657 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:37:55,659 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 23:37:58,614 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:37:58,907 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:38:01,229 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:38:01,230 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 23:38:01,760 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:38:01,761 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 23:38:02,203 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:38:02,204 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 23:38:02,845 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:38:02,847 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 23:38:03,337 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:38:03,339 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 23:38:03,823 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:38:03,824 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 23:38:06,425 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:38:07,069 - __main__ - INFO - Wellness break scheduled: https://www.google.com/calendar/event?eid=M2QzNmtqdjBjcHQ5Z2UycDU1MjQ5cmYzbmcgcHJhbmF2a29kbGluZ2VAbQ
+2025-09-08 23:38:07,356 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:38:08,355 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:44:10,330 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 23:44:10,335 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 23:44:10,349 - __main__ - INFO - Notion client initialized
+2025-09-08 23:44:10,349 - __main__ - INFO - Slack client initialized
+2025-09-08 23:44:10,349 - __main__ - INFO - Spotify client initialized
+2025-09-08 23:45:04,926 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:45:06,094 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:45:09,079 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:45:09,079 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 23:45:09,830 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:45:09,831 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 23:45:10,572 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:45:10,574 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 23:45:11,111 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:45:11,112 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 23:45:11,624 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:45:11,625 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 23:45:12,629 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:45:12,629 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 23:45:15,154 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:45:15,388 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:45:18,914 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:45:18,922 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 23:45:19,473 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:45:19,474 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 23:45:19,929 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:45:19,930 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 23:45:20,385 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:45:20,386 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 23:45:20,826 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:45:20,827 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 23:45:21,301 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:45:21,303 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 23:45:23,879 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:45:24,670 - __main__ - INFO - Wellness break scheduled: https://www.google.com/calendar/event?eid=OHFzcWFsMGthb3YzMTM1ZDhpdHFoZnZsa28gcHJhbmF2a29kbGluZ2VAbQ
+2025-09-08 23:45:24,960 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:45:26,260 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:49:41,246 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 23:49:41,254 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 23:49:41,270 - __main__ - INFO - Notion client initialized
+2025-09-08 23:49:41,271 - __main__ - INFO - Slack client initialized
+2025-09-08 23:49:41,271 - __main__ - INFO - Spotify client initialized
+2025-09-08 23:51:24,301 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:51:25,371 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:51:27,375 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:51:27,376 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 23:51:27,784 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:51:27,786 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 23:51:29,011 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:51:29,012 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 23:51:29,456 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:51:29,458 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 23:51:30,035 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:51:30,036 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 23:51:30,458 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:51:30,459 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 23:51:32,899 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:51:33,134 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-08 23:51:33,135 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 7.000000 seconds
+2025-09-08 23:51:40,411 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:51:41,551 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-08 23:51:41,552 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 30.000000 seconds
+2025-09-08 23:52:11,838 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:52:12,719 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-08 23:52:12,719 - groq._base_client - INFO - Retrying request to /openai/v1/chat/completions in 33.000000 seconds
+2025-09-08 23:52:46,092 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:54:31,061 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 23:54:31,066 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 23:54:31,078 - __main__ - INFO - Notion client initialized
+2025-09-08 23:54:31,078 - __main__ - INFO - Slack client initialized
+2025-09-08 23:54:31,080 - __main__ - INFO - Spotify client initialized
+2025-09-08 23:55:06,700 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 23:55:06,700 - __main__ - INFO - Google Calendar service initialized
+2025-09-08 23:55:06,700 - __main__ - INFO - Notion client initialized
+2025-09-08 23:55:06,700 - __main__ - INFO - Slack client initialized
+2025-09-08 23:55:06,716 - __main__ - INFO - Spotify client initialized
+2025-09-08 23:55:37,702 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:55:41,367 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:55:41,368 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 23:55:42,513 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:55:42,514 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 23:55:42,991 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:55:42,992 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 23:55:44,204 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:55:44,205 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 23:55:48,887 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:55:48,889 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 23:55:49,279 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:55:49,280 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 23:55:50,946 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:55:51,176 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:57:42,817 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:57:53,057 - google_auth_oauthlib.flow - INFO - "GET /?state=Z1qL8htALbERz2xUITkIxamtW6KjJu&code=4/0AVMBsJiLqdvdA2kbK2A0-MdgcA40dMIx8nJP98UqsySpRWOr4PX6C8BpAfRUSahqr0vFug&scope=https://www.googleapis.com/auth/calendar HTTP/1.1" 200 65
+2025-09-08 23:57:53,480 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 23:57:54,957 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:59:01,294 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:59:03,452 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:59:03,453 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 23:59:05,932 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:59:05,933 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 23:59:06,309 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:59:06,310 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 23:59:06,814 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:59:06,816 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 23:59:07,230 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:59:07,232 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 23:59:07,629 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:59:07,631 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 23:59:10,558 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:59:10,812 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:59:12,668 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:59:12,669 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-08 23:59:13,123 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:59:13,124 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-08 23:59:13,941 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:59:13,942 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-08 23:59:14,649 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:59:14,651 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-08 23:59:15,102 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:59:15,102 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-08 23:59:15,505 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-08 23:59:15,506 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-08 23:59:18,267 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:59:18,934 - __main__ - INFO - Wellness break scheduled: https://www.google.com/calendar/event?eid=cTFocm5odm84YThxajhtMnVxbGpycWowZm8gcHJhbmF2a29kbGluZ2VAbQ
+2025-09-08 23:59:19,204 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:59:20,480 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-08 23:59:22,372 - google_auth_oauthlib.flow - INFO - "GET /?state=TV90wyCqxbcPdIK7rW3A882gHHpbdj&code=4%2F0AVMBsJgLZm6bsRN5oFXfNtDlPt4QbFdrXUpR-F_KI9T5pjcNxQovH-KzpZpCjzx0LJo_rw&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcalendar HTTP/1.1" 200 65
+2025-09-08 23:59:22,752 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-08 23:59:24,067 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:06:31,083 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:06:33,233 - google_auth_oauthlib.flow - INFO - "GET /?state=MOF4jn8sjBIXbjsTXvuXugpQYPlsBO&code=4%2F0AVMBsJi62Fck63cPIOz923UGErEBFNzPA8J48XM12j4-Kh-vP8lKhAigMtwSH2cnmAVVAg&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcalendar HTTP/1.1" 200 65
+2025-09-09 00:06:33,677 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-09 00:06:35,305 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:06:40,730 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:08:32,098 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-09 00:08:32,098 - __main__ - INFO - Google Calendar service initialized
+2025-09-09 00:08:32,116 - __main__ - INFO - Notion client initialized
+2025-09-09 00:08:32,117 - __main__ - INFO - Slack client initialized
+2025-09-09 00:08:32,117 - __main__ - INFO - Spotify client initialized
+2025-09-09 00:09:43,257 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-09 00:09:43,262 - __main__ - INFO - Google Calendar service initialized
+2025-09-09 00:09:43,279 - __main__ - INFO - Notion client initialized
+2025-09-09 00:09:43,280 - __main__ - INFO - Slack client initialized
+2025-09-09 00:09:43,280 - __main__ - INFO - Spotify client initialized
+2025-09-09 00:10:27,629 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:10:30,284 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:10:30,286 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-09 00:10:30,732 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:10:30,733 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-09 00:10:31,371 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:10:31,372 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-09 00:10:31,849 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:10:31,849 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-09 00:10:32,294 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:10:32,299 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-09 00:10:32,809 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:10:32,810 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-09 00:10:34,607 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:10:34,937 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:12:21,867 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:12:23,809 - google_auth_oauthlib.flow - INFO - "GET /?state=tUc00hGM8BCtkMWbfOljU8Xqs1C0W7&code=4%2F0AVMBsJj_yEsTRzA6cim9Z-dsSy6o9p-TQIzPsysXxIPSCsCdKNNqWoOwEdwikCdCFgyP1A&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcalendar HTTP/1.1" 200 65
+2025-09-09 00:12:24,502 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-09 00:12:25,473 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:13:09,962 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:13:12,038 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:13:12,039 - __main__ - INFO - Found 0 Notion pages matching 'analyze my current mood'
+2025-09-09 00:13:12,508 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:13:12,509 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-09 00:13:13,769 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:13:13,770 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-09 00:13:14,200 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:13:14,201 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-09 00:13:16,009 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:13:16,009 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-09 00:13:16,808 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:13:16,810 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-09 00:13:17,610 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:13:17,610 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-09 00:13:19,214 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:13:19,487 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:13:21,812 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:13:21,812 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-09 00:13:22,415 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:13:22,416 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-09 00:13:23,887 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:13:23,888 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-09 00:13:24,689 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:13:24,692 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-09 00:13:25,619 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:13:25,620 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-09 00:13:26,125 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 00:13:26,126 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-09 00:13:27,854 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:13:28,154 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:13:30,739 - httpx - INFO - HTTP Request: PATCH https://api.notion.com/v1/blocks/204a7db6aca28002b3a2cab4d8bd6bb1/children "HTTP/1.1 200 OK"
+2025-09-09 00:13:30,903 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:14:22,453 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:15:09,380 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:15:15,984 - __main__ - ERROR - Execution error: Browser.close: Connection closed while reading from the driver
+2025-09-09 00:15:56,214 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-09 00:15:56,223 - __main__ - INFO - Google Calendar service initialized
+2025-09-09 00:15:56,236 - __main__ - INFO - Notion client initialized
+2025-09-09 00:15:56,236 - __main__ - INFO - Slack client initialized
+2025-09-09 00:15:56,236 - __main__ - INFO - Spotify client initialized
+2025-09-09 00:16:10,824 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 00:16:11,333 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-09-09 00:16:11,336 - __main__ - ERROR - Execution error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01jffqy9tjebjrq3c3hv9cj888` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98834, Requested 1363. Please try again in 2m50.119999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2025-09-09 21:11:27,672 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-09 21:11:28,116 - __main__ - INFO - Google Calendar service initialized
+2025-09-09 21:11:28,211 - __main__ - INFO - Notion client initialized
+2025-09-09 21:11:28,211 - __main__ - INFO - Slack client initialized
+2025-09-09 21:11:28,214 - __main__ - INFO - Spotify client initialized
+2025-09-09 21:19:38,164 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:19:41,020 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:19:41,024 - __main__ - INFO - Found 0 Notion pages matching 'analyze my wellness'
+2025-09-09 21:19:41,819 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:19:41,820 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-09 21:19:42,300 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:19:42,301 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-09 21:19:42,939 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:19:42,940 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-09 21:19:44,857 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:19:44,859 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-09 21:19:45,819 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:19:45,821 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-09 21:19:46,304 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:19:46,305 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-09 21:19:49,019 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:19:49,509 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:19:53,980 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:19:53,986 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-09 21:19:54,680 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:19:54,681 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-09 21:19:55,262 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:19:55,263 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-09 21:19:55,897 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:19:55,898 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-09 21:19:56,701 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:19:56,705 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-09 21:19:57,981 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:19:57,981 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-09 21:19:59,900 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:20:00,368 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:21:56,928 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:22:01,297 - google_auth_oauthlib.flow - INFO - "GET /?state=XHc92cuts3jDNeATqkRnHF7YFqq81J&code=4%2F0AVMBsJgJhnryF7gDxFVX21p0wxRXtz6qvkiiGNHy0Flk1dwItCkreyXrBWRnHhGmRvj4qg&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcalendar HTTP/1.1" 200 65
+2025-09-09 21:22:01,853 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-09 21:22:03,129 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:22:08,788 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:23:08,625 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:23:13,678 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:23:14,838 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:23:15,159 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:23:49,402 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:25:37,615 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:25:40,500 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:25:41,615 - httpx - INFO - HTTP Request: PATCH https://api.notion.com/v1/blocks/204a7db6aca28002b3a2cab4d8bd6bb1/children "HTTP/1.1 400 Bad Request"
+2025-09-09 21:25:41,831 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:25:43,317 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:25:45,941 - httpx - INFO - HTTP Request: POST https://api.replicate.com/v1/models/ali-vilab/modelscope-text-to-video-generation/predictions "HTTP/1.1 404 Not Found"
+2025-09-09 21:25:46,254 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:25:47,698 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:25:47,961 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:25:49,933 - httpx - INFO - HTTP Request: PATCH https://api.notion.com/v1/blocks/204a7db6aca28002b3a2cab4d8bd6bb1/children "HTTP/1.1 200 OK"
+2025-09-09 21:35:38,361 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-09 21:35:38,362 - __main__ - INFO - Google Calendar service initialized
+2025-09-09 21:35:38,362 - __main__ - INFO - Notion client initialized
+2025-09-09 21:35:38,362 - __main__ - INFO - Slack client initialized
+2025-09-09 21:35:38,362 - __main__ - INFO - Spotify client initialized
+2025-09-09 21:42:47,363 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:42:50,217 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:42:50,219 - __main__ - INFO - Found 0 Notion pages matching 'Tasks'
+2025-09-09 21:43:03,511 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:43:03,512 - __main__ - INFO - Found 0 Notion pages matching 'Projects'
+2025-09-09 21:43:04,038 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:43:04,228 - __main__ - INFO - Found 0 Notion pages matching 'Goals'
+2025-09-09 21:43:04,687 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:43:05,064 - __main__ - INFO - Found 1 Notion pages matching 'Notes'
+2025-09-09 21:43:05,521 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:43:05,521 - __main__ - INFO - Found 1 Notion pages matching 'To-Do'
+2025-09-09 21:43:05,963 - httpx - INFO - HTTP Request: POST https://api.notion.com/v1/search "HTTP/1.1 200 OK"
+2025-09-09 21:43:05,964 - __main__ - INFO - Found 0 Notion pages matching 'Work'
+2025-09-09 21:43:12,081 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:43:12,587 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:43:14,309 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:43:15,079 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:44:22,742 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:44:25,561 - google_auth_oauthlib.flow - INFO - "GET /?state=ovKFqlqIIV1GuAKTWDCyhrZPKvm8Va&code=4%2F0AVMBsJgtY4FmHuxyjsg6kjC0XeNYndmrS2ynxkXneUnpPnfiMV9ZbCr2iX0C4PUJSpKnAw&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcalendar HTTP/1.1" 200 65
+2025-09-09 21:44:26,165 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-09 21:44:27,285 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:44:31,841 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:46:03,985 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:47:01,139 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:47:07,486 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:47:31,385 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:47:33,888 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:47:34,027 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:47:39,656 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:47:39,837 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:48:10,234 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:48:12,547 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:48:13,272 - httpx - INFO - HTTP Request: PATCH https://api.notion.com/v1/blocks/204a7db6aca28002b3a2cab4d8bd6bb1/children "HTTP/1.1 400 Bad Request"
+2025-09-09 21:48:13,433 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:48:15,113 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:48:16,453 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:48:16,625 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-09-09 21:48:18,028 - httpx - INFO - HTTP Request: PATCH https://api.notion.com/v1/blocks/204a7db6aca28002b3a2cab4d8bd6bb1/children "HTTP/1.1 200 OK"
+2025-09-09 21:48:18,172 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"

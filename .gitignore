@@ -1,0 +1,11 @@
+.dist
+.env
+APIkey.txt
+langch
+__pycache__
+credentials.json
+token.json
+config.json
+db
+documents
+
